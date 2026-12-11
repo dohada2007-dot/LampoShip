@@ -902,6 +902,7 @@ body {
 }
 
 .why__item:hover {
+    color: #000;
     transform: translateY(-8px);
     border-color: var(--accent);
 }
@@ -914,7 +915,7 @@ body {
     height: 64px;
     margin-bottom: 24px;
     border-radius: 50%;
-    background: rgba(30, 107, 255, 0.12);
+    background: rgba(255, 192, 0, 0.12);
     color: var(--accent);
     font-size: 1.5rem;
     transition: background 0.3s, color 0.3s;
